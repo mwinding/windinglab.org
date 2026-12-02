@@ -3,7 +3,7 @@
   ![on-pull-request](../../actions/workflows/on-pull-request.yaml/badge.svg)
   ![on-schedule](../../actions/workflows/on-schedule.yaml/badge.svg)
 
-  # mwinding's Website
+  # Winding Lab website
 
   Visit **[mwinding.github.io/windinglab.org](https://mwinding.github.io/windinglab.org)** 🚀
 
