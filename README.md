@@ -5,6 +5,6 @@
 
   # mwinding's Website
 
-  Visit **[website URL](#)** 🚀
+  Visit **[mwinding.github.io/windinglab.org](https://mwinding.github.io/windinglab.org)** 🚀
 
   _Built with [Lab Website Template](https://greene-lab.gitbook.io/lab-website-template-docs)_
